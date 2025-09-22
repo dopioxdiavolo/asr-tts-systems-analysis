@@ -5,7 +5,13 @@
 
 import pandas as pd
 import numpy as np
+import sys
+import os
 from sqlalchemy import text
+
+# Добавляем путь к модулям базы данных
+sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'database_tools'))
+
 from database_config import get_session
 from models import System, SystemMetric, BenchmarkResult, Benchmark
 import logging

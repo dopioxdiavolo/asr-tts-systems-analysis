@@ -8,7 +8,6 @@ python-dateutil>=2.8.0
 # Database tools
 sqlalchemy>=1.4.0
 psycopg2-binary>=2.9.0
-sqlite3
 
 # Data analysis and visualization
 matplotlib>=3.6.0

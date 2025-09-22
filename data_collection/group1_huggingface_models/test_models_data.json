@@ -1,0 +1,38 @@
+[
+  {
+    "model_name": "openai/whisper-large-v3",
+    "author_organization": "OpenAI",
+    "system_type": "ASR",
+    "architecture": "whisper",
+    "downloads": 1000000,
+    "languages": [
+      "en",
+      "ru",
+      "es"
+    ],
+    "license": "MIT",
+    "created_date": "2022-09-21T00:00:00.000Z",
+    "description": "Large-scale multilingual speech recognition model",
+    "pipeline_tags": [
+      "automatic-speech-recognition"
+    ],
+    "model_url": "https://huggingface.co/openai/whisper-large-v3"
+  },
+  {
+    "model_name": "microsoft/speecht5_tts",
+    "author_organization": "Microsoft",
+    "system_type": "TTS",
+    "architecture": "speecht5",
+    "downloads": 500000,
+    "languages": [
+      "en"
+    ],
+    "license": "MIT",
+    "created_date": "2021-11-15T00:00:00.000Z",
+    "description": "Text-to-speech synthesis model",
+    "pipeline_tags": [
+      "text-to-speech"
+    ],
+    "model_url": "https://huggingface.co/microsoft/speecht5_tts"
+  }
+]

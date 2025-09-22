@@ -11,8 +11,15 @@ import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 import plotly.offline as pyo
-from analysis.data_analysis import DataAnalyzer
+import sys
+import os
 import logging
+
+# Добавляем пути к модулям
+sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'database_tools'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'analysis'))
+
+from data_analysis import DataAnalyzer
 
 # Настройка стилей
 plt.style.use('seaborn-v0_8')
